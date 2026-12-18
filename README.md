@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hey, I'm Omkar Wagh 👋
 
-<!--
-**omkarwagh14/omkarwagh14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Developer | Backend Development Enthusiast | Tech Explorer
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about technology, software development and turning ideas into practical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing TYBSc Computer Science
+- ☕ Working with Java and SQL
+- 🔧 Exploring Java Backend Development
+- 🚀 Currently learning Spring Framework & Spring Boot
+- 🧠 Strengthening Data Structures & Algorithms
+- 💻 Building projects and exploring new technologies
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+Java • SQL • JavaScript
+
+**Backend Development**
+
+JDBC • Servlets • JSP • Hibernate • REST APIs
+
+**Frontend Development**
+
+HTML • CSS • JavaScript • React
+
+**Database**
+
+MySQL
+
+**Tools & Technologies**
+
+Eclipse • VS Code • Git • GitHub • Maven
+
+---
+
+## 📚 Currently Exploring
+
+- Spring Framework & Spring Boot
+- Data Structures & Algorithms in Java
+- Backend Architecture
+- Building Real-World Projects
+
+---
+
+## 🎯 My Philosophy
+
+*Learn continuously. Build consistently. Improve relentlessly.*
+
+---
+
+⭐ Thanks for visiting my profile!
